@@ -1,3 +1,11 @@
 .venv/
 .DS_Store
 data/raw/
+# DuckDB database and temporary files
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+
+# Generated replay data and reports
+/data/replay/
+/reports/
