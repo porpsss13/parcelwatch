@@ -9,3 +9,7 @@ data/raw/
 # Generated replay data and reports
 /data/replay/
 /reports/
+
+# Python cache files
+__pycache__/
+*.pyc
